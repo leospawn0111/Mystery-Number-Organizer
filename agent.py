@@ -58,8 +58,8 @@ if missing:
 #  設定
 # ══════════════════════════════════════════════════
 
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-MODEL             = "claude-sonnet-4-20250514"
+ANTHROPIC_API_KEY = ("ANTHROPIC_API_KEY", "")
+MODEL             = ""
 AGENT_SCRIPT      = Path(__file__).parent / "番號整理器.py"
 
 VIDEO_EXTENSIONS = {
